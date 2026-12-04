@@ -154,7 +154,7 @@ p { margin: 0 0 1rem; }
   max-width: 30ch;
 }
 .lede em {
-  white-space: nowrap;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
   font-style: italic;
   background: linear-gradient(transparent 62%, color-mix(in srgb, var(--marigold) 45%, transparent) 62%);
   padding: 0 .1em;
