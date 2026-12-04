@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Direct Solvers | Simon Dirckx</title>
+  <meta name="description" content="Direct solvers that factorize a discretized PDE once, so the factorization can be re-used for many right-hand sides and for nonlinear and time-dependent equations.">
+  <meta name="theme-color" content="#142a52">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="home" href="../index.html">Simon Dirckx</a>
+      <nav aria-label="Site">
+        <a href="../index.html#research">Research</a>
+        <a class="optional" href="../index.html#publications">Publications</a>
+        <a href="../cv.pdf">CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- EDIT: the banner picture lives in images/research/ -->
+  <div class="hero" style="background-image: url('../images/research/direct-solvers-banner.jpg')">
+    <div class="hero-inner">
+      <a class="back" href="../index.html#research">Research</a>
+      <h1>Direct Solvers</h1>
+    </div>
+  </div>
+
+  <main id="main" class="theme-page">
+    <div class="content">
+
+      <!-- EDIT: summary and overview -->
+      <p class="lede">Direct solvers that factorize a discretized PDE once, so the factorization can be re-used for many right-hand sides and for nonlinear and time-dependent equations.</p>
+      <p>Hierarchical direct solvers for variable-coefficient elliptic and Helmholtz problems, including Lippmann–Schwinger equations, where the solver works with boundary-to-boundary operators on a hierarchy of subdomains. Hierarchical matrices compress the operators that couple neighbouring pieces.</p>
+      <p>Working with Y. Cai, J. Bagge, J. Kump and P.-G. Martinsson at the Oden Institute.</p>
+
+      <section>
+        <h2>Publications</h2>
+        <article class="pub">
+          <h4>A hierarchical direct solver for Lippmann–Schwinger equations based on boundary traces</h4>
+          <p class="authors">Y. Cai, <span class="me">S. Dirckx</span>, J. Bagge, P.-G. Martinsson</p>
+          <p class="venue"><em>J. Comput. Phys.</em>, submitted</p>
+          <p class="pub-links">
+            <a href="https://arxiv.org/abs/2611.00494">arXiv</a>
+            <a href="https://github.com/yunhuicai/HPS-LS">Code</a>
+          </p>
+        </article>
+        <article class="pub">
+          <h4>Direct solvers for slab decompositions of elliptic boundary value problems with hierarchical matrix acceleration</h4>
+          <p class="authors"><span class="me">S. Dirckx</span>, J. Kump, A. Yesypenko, P.-G. Martinsson</p>
+
+          <p class="pub-links">
+            <a href="https://github.com/SimonDirckx/SslabLU">Code</a>
+          </p>
+        </article>
+        <article class="pub">
+          <h4>An overlapping hierarchical direct solver for elliptic boundary value problems</h4>
+          <p class="authors"><span class="me">S. Dirckx</span>, P.-G. Martinsson</p>
+
+        </article>
+      </section>
+
+      <section>
+        <h2>Software</h2>
+        <ul class="software">
+          <li><a href="https://github.com/yunhuicai/HPS-LS">HPS-LS</a> <span class="lang">MATLAB</span><br>Hierarchical domain decomposition solver for variable-coefficient Helmholtz problems.</li>
+          <li><a href="https://github.com/SimonDirckx/SslabLU">SslabLU</a> <span class="lang">Python</span><br>Variable-coefficient elliptic PDE solver using domain decomposition.</li>
+        </ul>
+      </section>
+
+    </div>
+
+    <section class="more-themes">
+      <h2>Other research</h2>
+      <div class="tiles">
+          <a class="tile" href="domain-decomposition.html" style="background-image: url('../images/research/domain-decomposition.jpg')">
+            <span class="tile-title">Domain decomposition methods</span>
+          </a>
+          <a class="tile" href="large-scale-solvers.html" style="background-image: url('../images/research/large-scale-solvers.jpg')">
+            <span class="tile-title">Large-Scale Solvers</span>
+          </a>
+          <a class="tile" href="rational-approximation.html" style="background-image: url('../images/research/rational-approximation.jpg')">
+            <span class="tile-title">Rational Approximation</span>
+          </a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>© 2026 Simon Dirckx. Last updated December 2026.</p>
+    </footer>
+  </main>
+
+</body>
+</html>

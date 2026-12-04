@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- EDIT: name and one-line description (shown in search results and link previews) -->
+  <title>Simon Dirckx</title>
+  <meta name="description" content="Simon Dirckx is a postdoctoral fellow at the Oden Institute, UT Austin, working on fast solvers for PDEs, domain decomposition and rational approximation.">
+  <meta property="og:title" content="Simon Dirckx">
+  <meta property="og:description" content="Postdoctoral fellow in computational mathematics at the Oden Institute, UT Austin.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#142a52">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="page">
+
+    <!-- ===================== SIDEBAR ===================== -->
+    <aside class="panel">
+      <div class="panel-inner">
+
+        <!-- EDIT: your photo; replace images/profile.jpg (square works best) -->
+        <img class="photo" src="images/profile.jpg" alt="Photo of Simon Dirckx" width="132" height="132">
+
+        <h1 class="name">Simon<br>Dirckx</h1>
+
+        <p class="role">
+          Postdoctoral Fellow<br>
+          <a href="https://oden.utexas.edu">Oden Institute, UT Austin</a>
+        </p>
+
+        <nav class="toc" aria-label="On this page">
+          <a href="#about">About</a>
+          <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
+          <a href="#software">Software</a>
+        </nav>
+
+        <ul class="elsewhere">
+          <li><a href="cv.pdf">CV</a></li>
+          <li><a href="https://github.com/SimonDirckx">GitHub</a></li>
+          <li><a href="https://arxiv.org/search/?searchtype=author&amp;query=Dirckx%2C+Simon">arXiv</a></li>
+          <!-- EDIT: add your own IDs and remove the comment markers to show these
+          <li><a href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a></li>
+          <li><a href="https://orcid.org/YOUR-ORCID">ORCID</a></li>
+          -->
+        </ul>
+
+        <!-- Written this way so spam bots can't scrape your address easily -->
+        <p class="contact">
+          simon.dirckx [at] austin.utexas [dot] edu
+        </p>
+      </div>
+    </aside>
+
+    <!-- ===================== MAIN CONTENT ===================== -->
+    <main id="main">
+
+      <section id="about" class="about">
+        <h2>About</h2>
+        <!-- EDIT: your research in one sentence. This is the first thing visitors read. -->
+        <p class="lede">
+          I am a computational mathematician working in <em>domain decompositions</em>, structured
+          matrices and tensors, and fast direct solvers, with applications in variable-coefficient
+          elliptic PDEs, scattering problems and nonlinear eigenvalue problems.
+        </p>
+        <p>
+          I'm a postdoctoral fellow in computational mathematics at the
+          <a href="https://oden.utexas.edu">Oden Institute</a>, UT Austin, working with
+          Per-Gunnar Martinsson. My interests include structured matrices, domain decomposition,
+          tensor compression, and approximation theory for functions and operators. Recently I have
+          focused on re-using direct factorizations for nonlinear and time-dependent equations.
+          My main aim is to write and analyze efficient, robust methods, and to develop software
+          for real-world applications.
+        </p>
+        <p>
+          I received my PhD in 2024 from KU Leuven, in the NUMA research group, advised by
+          Daan Huybrechs and Karl Meerbergen. My thesis was on efficient representations of
+          wavenumber-dependent BEM matrices.
+        </p>
+      </section>
+
+      <section id="research">
+        <h2>Research</h2>
+        <!-- EDIT: one <a class="tile"> per theme. Each links to a page in the research/ folder.
+             To change a picture, put your image in images/research/ and update the url(...) below. -->
+        <div class="tiles">
+          <a class="tile" href="research/domain-decomposition.html" style="background-image: url('images/research/domain-decomposition.jpg')">
+            <span class="tile-title">Domain decomposition methods</span>
+          </a>
+          <a class="tile" href="research/direct-solvers.html" style="background-image: url('images/research/direct-solvers.jpg')">
+            <span class="tile-title">Direct Solvers</span>
+          </a>
+          <a class="tile" href="research/large-scale-solvers.html" style="background-image: url('images/research/large-scale-solvers.jpg')">
+            <span class="tile-title">Large-Scale Solvers</span>
+          </a>
+          <a class="tile" href="research/rational-approximation.html" style="background-image: url('images/research/rational-approximation.jpg')">
+            <span class="tile-title">Rational Approximation</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="publications">
+        <h2>Publications</h2>
+        <!-- EDIT: one <div class="year"> per group, one <article class="pub"> per paper. -->
+        <div class="year">
+          <h3 class="year-label status">Accepted</h3>
+          <div class="year-pubs">
+            <article class="pub">
+              <h4>An overlapping domain decomposition method based on solution-transfer operators</h4>
+              <p class="authors"><span class="me">S. Dirckx</span>, A. Yesypenko, P.-G. Martinsson</p>
+              <p class="venue"><em>SIAM J. Sci. Comput.</em>, accepted</p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/abs/2510.25991">arXiv</a>
+              </p>
+            </article>
+            <article class="pub">
+              <h4>QR-based parallel set-valued approximation with rational functions</h4>
+              <p class="authors"><span class="me">S. Dirckx</span>, K. Meerbergen, D. Huybrechs</p>
+              <p class="venue"><em>SIAM J. Sci. Comput.</em>, accepted</p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/abs/2312.10260">arXiv</a>
+                <a href="https://github.com/SimonDirckx/pqraaa">Code</a>
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <div class="year">
+          <h3 class="year-label status">Submitted</h3>
+          <div class="year-pubs">
+            <article class="pub">
+              <h4>A hierarchical direct solver for Lippmann–Schwinger equations based on boundary traces</h4>
+              <p class="authors">Y. Cai, <span class="me">S. Dirckx</span>, J. Bagge, P.-G. Martinsson</p>
+              <p class="venue"><em>J. Comput. Phys.</em>, submitted</p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/abs/2611.00494">arXiv</a>
+                <a href="https://github.com/yunhuicai/HPS-LS">Code</a>
+              </p>
+            </article>
+            <article class="pub">
+              <h4>Applications of QR-based vector-valued rational approximation</h4>
+              <p class="authors"><span class="me">S. Dirckx</span>, J. Bagge, D. Huybrechs</p>
+              <p class="venue"><em>Res. Math. Sci.</em>, in review</p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/abs/2601.23237">arXiv</a>
+                <a href="https://github.com/SimonDirckx/QR-AAA-Applications">Code</a>
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <div class="year">
+          <h3 class="year-label status">In preparation</h3>
+          <div class="year-pubs">
+            <article class="pub">
+              <h4>Direct solvers for slab decompositions of elliptic boundary value problems with hierarchical matrix acceleration</h4>
+              <p class="authors"><span class="me">S. Dirckx</span>, J. Kump, A. Yesypenko, P.-G. Martinsson</p>
+
+              <p class="pub-links">
+                <a href="https://github.com/SimonDirckx/SslabLU">Code</a>
+              </p>
+            </article>
+            <article class="pub">
+              <h4>An overlapping hierarchical direct solver for elliptic boundary value problems</h4>
+              <p class="authors"><span class="me">S. Dirckx</span>, P.-G. Martinsson</p>
+
+            </article>
+          </div>
+        </div>
+
+        <div class="year">
+          <h3 class="year-label">2024</h3>
+          <div class="year-pubs">
+            <article class="pub">
+              <h4>Efficient representations of wavenumber dependent BEM matrices: construction and analysis for the 3D scalar Helmholtz equation</h4>
+              <p class="authors"><span class="me">S. Dirckx</span></p>
+              <p class="venue">PhD thesis, KU Leuven, 2024</p>
+              <p class="pub-links">
+                <a href="https://lirias.kuleuven.be/4130497?lang=en">Lirias</a>
+                <a href="https://gitlab.kuleuven.be/numa/software/beachpack">Code</a>
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <div class="year">
+          <h3 class="year-label">2023</h3>
+          <div class="year-pubs">
+            <article class="pub">
+              <h4>On the computation of the SVD of Fourier submatrices</h4>
+              <p class="authors"><span class="me">S. Dirckx</span>, D. Huybrechs, R. Ongenae</p>
+              <p class="venue"><em>J. Sci. Comput.</em> 95, 68, 2023</p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/abs/2208.12583">arXiv</a>
+                <a href="https://doi.org/10.1007/s10915-023-02171-z">DOI</a>
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <div class="year">
+          <h3 class="year-label">2022</h3>
+          <div class="year-pubs">
+            <article class="pub">
+              <h4>Frequency extraction for BEM matrices arising from the 3D scalar Helmholtz equation</h4>
+              <p class="authors"><span class="me">S. Dirckx</span>, D. Huybrechs, K. Meerbergen</p>
+              <p class="venue"><em>SIAM J. Sci. Comput.</em> 44(5): B1282–B1311, 2022</p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/abs/2012.14287">arXiv</a>
+                <a href="https://doi.org/10.1137/20M1382957">DOI</a>
+                <a href="https://gitlab.kuleuven.be/numa/software/beachpack">Code</a>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="software">
+        <h2>Software</h2>
+        <!-- EDIT: one <li> per package -->
+        <ul class="sw-list">
+          <li>
+            <a class="sw-name" href="https://github.com/SimonDirckx/SslabLU">SslabLU</a> <span class="lang">Python</span>
+            <p>Variable-coefficient elliptic PDE solver using domain decomposition.</p>
+            <a class="sw-url" href="https://github.com/SimonDirckx/SslabLU">github.com/SimonDirckx/SslabLU</a>
+          </li>
+          <li>
+            <a class="sw-name" href="https://github.com/yunhuicai/HPS-LS">HPS-LS</a> <span class="lang">MATLAB</span>
+            <p>Hierarchical domain decomposition solver for variable-coefficient Helmholtz problems.</p>
+            <a class="sw-url" href="https://github.com/yunhuicai/HPS-LS">github.com/yunhuicai/HPS-LS</a>
+          </li>
+          <li>
+            <a class="sw-name" href="https://github.com/SimonDirckx/QR-AAA-Applications">QR-AAA</a> <span class="lang">MATLAB</span>
+            <p>Vector-valued and multivariate rational approximation package demonstrating applications of QR-AAA.</p>
+            <a class="sw-url" href="https://github.com/SimonDirckx/QR-AAA-Applications">github.com/SimonDirckx/QR-AAA-Applications</a>
+          </li>
+          <li>
+            <a class="sw-name" href="https://github.com/SimonDirckx/pqraaa">PQR-AAA</a> <span class="lang">C++</span>
+            <p>High-performance vector-valued rational approximation package.</p>
+            <a class="sw-url" href="https://github.com/SimonDirckx/pqraaa">github.com/SimonDirckx/pqraaa</a>
+          </li>
+          <li>
+            <a class="sw-name" href="https://gitlab.kuleuven.be/numa/software/beachpack">BEACHpack</a> <span class="lang">C++</span>
+            <p>High-performance wavenumber-dependent Helmholtz BEM solver.</p>
+            <a class="sw-url" href="https://gitlab.kuleuven.be/numa/software/beachpack">gitlab.kuleuven.be/numa/software/beachpack</a>
+          </li>
+        </ul>
+      </section>
+
+      <footer class="site-footer">
+        <!-- EDIT: update the date when you change the page -->
+        <p>© 2026 Simon Dirckx. Last updated December 2026.</p>
+      </footer>
+    </main>
+  </div>
+
+</body>
+</html>

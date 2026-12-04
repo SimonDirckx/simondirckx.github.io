@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rational Approximation | Simon Dirckx</title>
+  <meta name="description" content="Fast, parallel algorithms that approximate many functions at once with rational functions sharing the same poles.">
+  <meta name="theme-color" content="#142a52">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="home" href="../index.html">Simon Dirckx</a>
+      <nav aria-label="Site">
+        <a href="../index.html#research">Research</a>
+        <a class="optional" href="../index.html#publications">Publications</a>
+        <a href="../cv.pdf">CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- EDIT: the banner picture lives in images/research/ -->
+  <div class="hero" style="background-image: url('../images/research/rational-approximation-banner.jpg')">
+    <div class="hero-inner">
+      <a class="back" href="../index.html#research">Research</a>
+      <h1>Rational Approximation</h1>
+    </div>
+  </div>
+
+  <main id="main" class="theme-page">
+    <div class="content">
+
+      <!-- EDIT: summary and overview -->
+      <p class="lede">Fast, parallel algorithms that approximate many functions at once with rational functions sharing the same poles.</p>
+      <p>QR-AAA is a set-valued variant of the AAA algorithm. It speeds up set-valued AAA by working with an approximate orthogonal basis from a truncated QR decomposition, while keeping its accuracy and robustness. A parallel version, PQR-AAA, is implemented in C++ for high-performance computing.</p>
+      <p>Applications include Stokes flow computation, multivariate rational approximation, function extension, new quadrature methods and near-field approximation in the boundary element method.</p>
+
+      <section>
+        <h2>Publications</h2>
+        <article class="pub">
+          <h4>QR-based parallel set-valued approximation with rational functions</h4>
+          <p class="authors"><span class="me">S. Dirckx</span>, K. Meerbergen, D. Huybrechs</p>
+          <p class="venue"><em>SIAM J. Sci. Comput.</em>, accepted</p>
+          <p class="pub-links">
+            <a href="https://arxiv.org/abs/2312.10260">arXiv</a>
+            <a href="https://github.com/SimonDirckx/pqraaa">Code</a>
+          </p>
+        </article>
+        <article class="pub">
+          <h4>Applications of QR-based vector-valued rational approximation</h4>
+          <p class="authors"><span class="me">S. Dirckx</span>, J. Bagge, D. Huybrechs</p>
+          <p class="venue"><em>Res. Math. Sci.</em>, in review</p>
+          <p class="pub-links">
+            <a href="https://arxiv.org/abs/2601.23237">arXiv</a>
+            <a href="https://github.com/SimonDirckx/QR-AAA-Applications">Code</a>
+          </p>
+        </article>
+      </section>
+
+      <section>
+        <h2>Software</h2>
+        <ul class="software">
+          <li><a href="https://github.com/SimonDirckx/QR-AAA-Applications">QR-AAA</a> <span class="lang">MATLAB</span><br>Vector-valued and multivariate rational approximation package demonstrating applications of QR-AAA.</li>
+          <li><a href="https://github.com/SimonDirckx/pqraaa">PQR-AAA</a> <span class="lang">C++</span><br>High-performance vector-valued rational approximation package.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Talks</h2>
+        <ul class="talks">
+          <li>Applications of QR-AAA. BIRS workshop on rational approximation, Banff, Apr 2025.</li>
+          <li>Parallel set-valued rational approximation for PDEs. SIAM CSE25, Fort Worth, Mar 2025.</li>
+        </ul>
+      </section>
+
+    </div>
+
+    <section class="more-themes">
+      <h2>Other research</h2>
+      <div class="tiles">
+          <a class="tile" href="domain-decomposition.html" style="background-image: url('../images/research/domain-decomposition.jpg')">
+            <span class="tile-title">Domain decomposition methods</span>
+          </a>
+          <a class="tile" href="direct-solvers.html" style="background-image: url('../images/research/direct-solvers.jpg')">
+            <span class="tile-title">Direct Solvers</span>
+          </a>
+          <a class="tile" href="large-scale-solvers.html" style="background-image: url('../images/research/large-scale-solvers.jpg')">
+            <span class="tile-title">Large-Scale Solvers</span>
+          </a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>© 2026 Simon Dirckx. Last updated December 2026.</p>
+    </footer>
+  </main>
+
+</body>
+</html>

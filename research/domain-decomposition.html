@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Domain decomposition methods | Simon Dirckx</title>
+  <meta name="description" content="Solving large elliptic PDEs by splitting the domain into overlapping thin slabs or shells, and coupling them through a small reduced system.">
+  <meta name="theme-color" content="#142a52">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="home" href="../index.html">Simon Dirckx</a>
+      <nav aria-label="Site">
+        <a href="../index.html#research">Research</a>
+        <a class="optional" href="../index.html#publications">Publications</a>
+        <a href="../cv.pdf">CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- EDIT: the banner picture lives in images/research/ -->
+  <div class="hero" style="background-image: url('../images/research/domain-decomposition-banner.jpg')">
+    <div class="hero-inner">
+      <a class="back" href="../index.html#research">Research</a>
+      <h1>Domain decomposition methods</h1>
+    </div>
+  </div>
+
+  <main id="main" class="theme-page">
+    <div class="content">
+
+      <!-- EDIT: summary and overview -->
+      <p class="lede">Solving large elliptic PDEs by splitting the domain into overlapping thin slabs or shells, and coupling them through a small reduced system.</p>
+      <p>A fast spectral overlapping domain decomposition method for general variable-coefficient elliptic PDEs on regular domains. The domain is tessellated into overlapping slabs or shells, and solution-transfer operators between neighbouring pieces are used to form a reduced linear system explicitly. Its conditioning is bounded independently of the discretization.</p>
+      <p>Working with A. Yesypenko, J. Kump and P.-G. Martinsson at the Oden Institute.</p>
+
+      <section>
+        <h2>Publications</h2>
+        <article class="pub">
+          <h4>An overlapping domain decomposition method based on solution-transfer operators</h4>
+          <p class="authors"><span class="me">S. Dirckx</span>, A. Yesypenko, P.-G. Martinsson</p>
+          <p class="venue"><em>SIAM J. Sci. Comput.</em>, accepted</p>
+          <p class="pub-links">
+            <a href="https://arxiv.org/abs/2510.25991">arXiv</a>
+          </p>
+        </article>
+        <article class="pub">
+          <h4>Direct solvers for slab decompositions of elliptic boundary value problems with hierarchical matrix acceleration</h4>
+          <p class="authors"><span class="me">S. Dirckx</span>, J. Kump, A. Yesypenko, P.-G. Martinsson</p>
+
+          <p class="pub-links">
+            <a href="https://github.com/SimonDirckx/SslabLU">Code</a>
+          </p>
+        </article>
+        <article class="pub">
+          <h4>An overlapping hierarchical direct solver for elliptic boundary value problems</h4>
+          <p class="authors"><span class="me">S. Dirckx</span>, P.-G. Martinsson</p>
+
+        </article>
+      </section>
+
+      <section>
+        <h2>Software</h2>
+        <ul class="software">
+          <li><a href="https://github.com/SimonDirckx/SslabLU">SslabLU</a> <span class="lang">Python</span><br>Variable-coefficient elliptic PDE solver using domain decomposition.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Talks</h2>
+        <ul class="talks">
+          <li>A spectral overlapping multislab solver for variable coefficient PDEs. ICOSAHOM 2025, Montréal, Jul 2025.</li>
+          <li>A fast spectral overlapping domain decomposition method with discretization-independent conditioning bounds. Institut Mittag-Leffler, Stockholm, Oct 2025; NUMA seminar, KU Leuven, Dec 2025.</li>
+        </ul>
+      </section>
+
+    </div>
+
+    <section class="more-themes">
+      <h2>Other research</h2>
+      <div class="tiles">
+          <a class="tile" href="direct-solvers.html" style="background-image: url('../images/research/direct-solvers.jpg')">
+            <span class="tile-title">Direct Solvers</span>
+          </a>
+          <a class="tile" href="large-scale-solvers.html" style="background-image: url('../images/research/large-scale-solvers.jpg')">
+            <span class="tile-title">Large-Scale Solvers</span>
+          </a>
+          <a class="tile" href="rational-approximation.html" style="background-image: url('../images/research/rational-approximation.jpg')">
+            <span class="tile-title">Rational Approximation</span>
+          </a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>© 2026 Simon Dirckx. Last updated December 2026.</p>
+    </footer>
+  </main>
+
+</body>
+</html>
