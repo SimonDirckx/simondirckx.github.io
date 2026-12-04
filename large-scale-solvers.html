@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Large-Scale Solvers | Simon Dirckx</title>
+  <meta name="description" content="Methods and high-performance software for problems that are too large for standard tools, such as wave scattering simulated across a whole range of frequencies.">
+  <meta name="theme-color" content="#142a52">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="home" href="../index.html">Simon Dirckx</a>
+      <nav aria-label="Site">
+        <a href="../index.html#research">Research</a>
+        <a class="optional" href="../index.html#publications">Publications</a>
+        <a href="../cv.pdf">CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- EDIT: the banner picture lives in images/research/ -->
+  <div class="hero" style="background-image: url('../images/research/large-scale-solvers-banner.jpg')">
+    <div class="hero-inner">
+      <a class="back" href="../index.html#research">Research</a>
+      <h1>Large-Scale Solvers</h1>
+    </div>
+  </div>
+
+  <main id="main" class="theme-page">
+    <div class="content">
+
+      <!-- EDIT: summary and overview -->
+      <p class="lede">Methods and high-performance software for problems that are too large for standard tools, such as wave scattering simulated across a whole range of frequencies.</p>
+      <p>Boundary element methods lead to large, dense linear systems, and the cost of standard fast methods grows with the wavenumber. My PhD work built a data-sparse representation of BEM matrices valid for a whole range of frequencies by extracting the known phase of the Green's function, so the full matrix can be sampled cheaply at any frequency.</p>
+      <p>This work was done with D. Huybrechs and K. Meerbergen in the NUMA group at KU Leuven.</p>
+
+      <section>
+        <h2>Publications</h2>
+        <article class="pub">
+          <h4>Frequency extraction for BEM matrices arising from the 3D scalar Helmholtz equation</h4>
+          <p class="authors"><span class="me">S. Dirckx</span>, D. Huybrechs, K. Meerbergen</p>
+          <p class="venue"><em>SIAM J. Sci. Comput.</em> 44(5): B1282–B1311, 2022</p>
+          <p class="pub-links">
+            <a href="https://arxiv.org/abs/2012.14287">arXiv</a>
+            <a href="https://doi.org/10.1137/20M1382957">DOI</a>
+            <a href="https://gitlab.kuleuven.be/numa/software/beachpack">Code</a>
+          </p>
+        </article>
+        <article class="pub">
+          <h4>Efficient representations of wavenumber dependent BEM matrices: construction and analysis for the 3D scalar Helmholtz equation</h4>
+          <p class="authors"><span class="me">S. Dirckx</span></p>
+          <p class="venue">PhD thesis, KU Leuven, 2024</p>
+          <p class="pub-links">
+            <a href="https://lirias.kuleuven.be/4130497?lang=en">Lirias</a>
+            <a href="https://gitlab.kuleuven.be/numa/software/beachpack">Code</a>
+          </p>
+        </article>
+      </section>
+
+      <section>
+        <h2>Software</h2>
+        <ul class="software">
+          <li><a href="https://gitlab.kuleuven.be/numa/software/beachpack">BEACHpack</a> <span class="lang">C++</span><br>High-performance wavenumber-dependent Helmholtz BEM solver.</li>
+          <li><a href="https://github.com/SimonDirckx/pqraaa">PQR-AAA</a> <span class="lang">C++</span><br>High-performance vector-valued rational approximation package.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Talks</h2>
+        <ul class="talks">
+          <li>Frequency sweeping for the Helmholtz equation: preconditioning and efficient solves. SIAM CSE23, Amsterdam, Feb 2023.</li>
+          <li>A data-compact representation for frequency-dependent BEM matrices. WAVES 2022, Palaiseau, Jul 2022.</li>
+        </ul>
+      </section>
+
+    </div>
+
+    <section class="more-themes">
+      <h2>Other research</h2>
+      <div class="tiles">
+          <a class="tile" href="domain-decomposition.html" style="background-image: url('../images/research/domain-decomposition.jpg')">
+            <span class="tile-title">Domain decomposition methods</span>
+          </a>
+          <a class="tile" href="direct-solvers.html" style="background-image: url('../images/research/direct-solvers.jpg')">
+            <span class="tile-title">Direct Solvers</span>
+          </a>
+          <a class="tile" href="rational-approximation.html" style="background-image: url('../images/research/rational-approximation.jpg')">
+            <span class="tile-title">Rational Approximation</span>
+          </a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>© 2026 Simon Dirckx. Last updated December 2026.</p>
+    </footer>
+  </main>
+
+</body>
+</html>
