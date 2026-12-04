@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Direct Solvers | Simon Dirckx</title>
-  <meta name="description" content="Direct solvers that factorize a discretized PDE once, so the factorization can be re-used for many right-hand sides and for nonlinear and time-dependent equations.">
+  <meta name="description" content="Direct solvers for PDEs, with factorization re-use across inputs, timesteps and Newton iterations.">
   <meta name="theme-color" content="#142a52">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,8 +38,8 @@
     <div class="content">
 
       <!-- EDIT: summary and overview -->
-      <p class="lede">Direct solvers that factorize a discretized PDE once, so the factorization can be re-used for many right-hand sides and for nonlinear and time-dependent equations.</p>
-      <p>Hierarchical direct solvers for variable-coefficient elliptic and Helmholtz problems, including Lippmann–Schwinger equations, where the solver works with boundary-to-boundary operators on a hierarchy of subdomains. Hierarchical matrices compress the operators that couple neighbouring pieces.</p>
+      <p class="lede">Direct solvers for PDEs, with factorization re-use across inputs, timesteps and Newton iterations.</p>
+      <p>I am currently working on hierarchical factorizations and H-matrix accelerated direct solvers for variable-coefficient elliptic and scattering problems, based on interface-to-interface maps. My ongoing research attempts to identify and quantify how these solvers can be used in IMEX schemes for time-dependent problems and quasi-Newton methods for nonlinear problems.</p>
       <p>Working with Y. Cai, J. Bagge, J. Kump and P.-G. Martinsson at the Oden Institute.</p>
 
       <section>

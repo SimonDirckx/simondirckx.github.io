@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Domain decomposition methods | Simon Dirckx</title>
-  <meta name="description" content="Solving large elliptic PDEs by splitting the domain into overlapping thin slabs or shells, and coupling them through a small reduced system.">
+  <meta name="description" content="Solving elliptic PDEs using domain decomposition techniques.">
   <meta name="theme-color" content="#142a52">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,9 +38,9 @@
     <div class="content">
 
       <!-- EDIT: summary and overview -->
-      <p class="lede">Solving large elliptic PDEs by splitting the domain into overlapping thin slabs or shells, and coupling them through a small reduced system.</p>
-      <p>A fast spectral overlapping domain decomposition method for general variable-coefficient elliptic PDEs on regular domains. The domain is tessellated into overlapping slabs or shells, and solution-transfer operators between neighbouring pieces are used to form a reduced linear system explicitly. Its conditioning is bounded independently of the discretization.</p>
-      <p>Working with A. Yesypenko, J. Kump and P.-G. Martinsson at the Oden Institute.</p>
+      <p class="lede">Solving elliptic PDEs using domain decomposition techniques.</p>
+      <p>Currently, I consider two types of overlapping domain decompositions: thin slab decompositions, leading to tridiagonal, Fredholm-type systems that are well-suited for direct solvers, and hierarchical domain decompositions with accompanying hierarchical direct solvers. In both cases, the factorizations are accelerated using hierarchical matrix arithmetic. Local systems are coupled using solution-transfer operators, leading to multilevel Fredholm equilibrium systems. For variable-media scattering I worked on a solver using hierarchically merged scattering operators built from locally coupled interior-exterior solution maps.</p>
+      <p>Working with A. Yesypenko, J. Kump, Y. Cai and P.-G. Martinsson at the Oden Institute.</p>
 
       <section>
         <h2>Publications</h2>
@@ -50,6 +50,15 @@
           <p class="venue"><em>SIAM J. Sci. Comput.</em>, accepted</p>
           <p class="pub-links">
             <a href="https://arxiv.org/abs/2510.25991">arXiv</a>
+          </p>
+        </article>
+        <article class="pub">
+          <h4>A hierarchical direct solver for Lippmann–Schwinger equations based on boundary traces</h4>
+          <p class="authors">Y. Cai, <span class="me">S. Dirckx</span>, J. Bagge, P.-G. Martinsson</p>
+          <p class="venue"><em>J. Comput. Phys.</em>, submitted</p>
+          <p class="pub-links">
+            <a href="https://arxiv.org/abs/2611.00494">arXiv</a>
+            <a href="https://github.com/yunhuicai/HPS-LS">Code</a>
           </p>
         </article>
         <article class="pub">
@@ -71,6 +80,7 @@
         <h2>Software</h2>
         <ul class="software">
           <li><a href="https://github.com/SimonDirckx/SslabLU">SslabLU</a> <span class="lang">Python</span><br>Variable-coefficient elliptic PDE solver using domain decomposition.</li>
+          <li><a href="https://github.com/yunhuicai/HPS-LS">HPS-LS</a> <span class="lang">MATLAB</span><br>Hierarchical domain decomposition solver for variable-coefficient Helmholtz problems.</li>
         </ul>
       </section>
 
